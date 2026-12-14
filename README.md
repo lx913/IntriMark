@@ -6,35 +6,35 @@ This repository contains the official implementation of **"Watermarking as a Lea
 [![Hugging Face Model](https://img.shields.io/badge/🤗-Model-yellow)](https://huggingface.co/Xiang3/IntriMark-UNet)
 [![Hugging Face Dataset](https://img.shields.io/badge/🤗-Dataset-yellow)](https://huggingface.co/datasets/Xiang3/IntriMark-Generated-Images)
 
-## 1. Installation
+## 1. Quick Evaluation
 
-Clone this repository and install the required dependencies:
+If you already have `torch`, `torchvision`, and `Pillow (PIL)` installed, you can directly evaluate IntriMark on the provided example images without installing the full dependencies, downloading the diffusion model, or performing any training.
 
 ```bash
 git clone https://github.com/lx913/IntriMark.git
 cd IntriMark
+python detect_watermark.py -image_dir example_images
+```
+
+We provide example images and a pretrained watermark decoder for quick evaluation. The script reports the bit accuracy and watermark detection result for each image, as well as the overall mean bit accuracy and detection rate.
+
+You can also evaluate your own images by specifying a different image directory.
+
+## 2. Installation
+
+For full reproduction, including model training, image generation, and robustness evaluation, install the required dependencies:
+
+```bash
 pip install -r requirements.txt
 ```
 
 All commands below should be executed from the root directory of this repository.
 
-## 2. Quick Evaluation
-
-We provide example images and a pretrained watermark decoder for quick evaluation without training or running the diffusion model.
-
-Run the following command to detect watermarks in the example images:
-
-```bash
-python detect_watermark.py -image_dir example_images
-```
-
-The script reports the bit accuracy and watermark detection result for each image, as well as the overall mean bit accuracy and detection rate.
-
-You can also evaluate your own images by specifying a different image directory.
-
 ## 3. Method Workflow
 
-The overall workflow of IntriMark is illustrated in ![IntriMark Workflow](./workflow.png).
+The overall workflow of IntriMark is illustrated below.
+
+![IntriMark Workflow](./workflow.png)
 
 IntriMark consists of two training stages: latent watermark pre-training and watermarking the diffusion model. After training, watermarks are intrinsically embedded into generated images and can be detected using the pretrained watermark decoder.
 
