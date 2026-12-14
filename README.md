@@ -34,7 +34,7 @@ You can also evaluate your own images by specifying a different image directory.
 
 ## 3. Method Workflow
 
-The overall workflow of IntriMark is illustrated in [workflow.png](./workflow.png).
+The overall workflow of IntriMark is illustrated in ![IntriMark Workflow](./workflow.png).
 
 IntriMark consists of two training stages: latent watermark pre-training and watermarking the diffusion model. After training, watermarks are intrinsically embedded into generated images and can be detected using the pretrained watermark decoder.
 
