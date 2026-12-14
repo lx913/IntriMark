@@ -1,6 +1,6 @@
 # IntriMark: Watermarking as a Learned Intrinsic Property of Diffusion Models
 
-This repository contains the official implementation of **Watermarking as a Learned Intrinsic Property of Diffusion Models** (NeurIPS 2026), an intrinsic watermarking method for provenance verification of diffusion models.
+This repository contains the official implementation of **"Watermarking as a Learned Intrinsic Property of Diffusion Models"** (NeurIPS 2026), an intrinsic watermarking method for provenance verification of diffusion models.
 
 [![Paper](https://img.shields.io/badge/Paper-OpenReview-blue)](https://openreview.net/pdf?id=v26DCJujUa)
 [![Hugging Face Model](https://img.shields.io/badge/🤗-Model-yellow)](https://huggingface.co/Xiang3/IntriMark-UNet)
